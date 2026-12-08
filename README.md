@@ -1,5 +1,9 @@
 # Senja Stadium — Sunset Soccer
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/yoelwib11/senja-stadium-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/yoelwib11/senja-stadium-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A complete, original 5-a-side soccer game for the make.fun "Make the best soccer game"
 bounty. Cirebon Sunset (orange) versus Jakarta Rain (blue), played as the sun goes
 down over a packed stand — a 90-second match on a striped pitch with two goals with
@@ -49,3 +53,7 @@ names the winner.
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/dossier.json
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yoelwib11&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards · Bounty: [Make the best soccer game](https://make.fun/bounty/best-soccer-game-20261207-1600)</sub>
